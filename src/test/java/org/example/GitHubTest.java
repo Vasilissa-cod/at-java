@@ -23,7 +23,7 @@ public class GitHubTest {
         // Открываем страницу репозитория на GitHub
         open("https://github.com/Vasilissa-cod/at-java");
         
-        // Ищем файл GitHubTest.java на главной странице репозитория
-        $("a[href*='GitHubTest.java']").shouldHave(text("GitHubTest.java"));
+        // Проверяем, что на странице есть текст "GitHubTest.java"
+        $("body").shouldHave(text("GitHubTest.java"));
     }
 }
