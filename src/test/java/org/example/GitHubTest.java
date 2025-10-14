@@ -24,6 +24,6 @@ public class GitHubTest {
         open("https://github.com/Vasilissa-cod/at-java");
         
         // Ищем файл GitHubTest.java в списке файлов
-        $("[data-testid='file-name']").shouldHave(text("GitHubTest.java"));
+        $("a[title='GitHubTest.java']").shouldHave(text("GitHubTest.java"));
     }
 }
